@@ -1,3 +1,3 @@
 # test_superAgent_repo
 
-Test repo for dsh-superagent.
+Test Repository for dsh-superagent.
